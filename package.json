@@ -1,0 +1,24 @@
+{
+  "name": "insta-ai-pro",
+  "version": "1.1.0",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "desktop": "electron .",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "openai": "^5.12.2",
+    "@capacitor/core": "^7.4.2"
+  },
+  "devDependencies": {
+    "electron": "^37.2.6",
+    "@capacitor/cli": "^7.4.2"
+  }
+}
